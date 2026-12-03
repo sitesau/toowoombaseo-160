@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1081,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-160",
+  "project": "seo-services-toowoomba-glossary-59eea0b7eae1eefdd0d1cba1eb91f4a",
+  "parent_t1_ref": "toowoombaseo-014",
+  "node_role": "buffer",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba glossary",
+  "intended_url": "https://aumedia.neocities.org/seo-services-toowoomba-glossary-59eea0b7eae1eefdd0d1cba1eb91f4a/",
+  "tier": "T2",
+  "writeback_nonce": "f3dc771689f1c5e6",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/toowoombaseo-014/seo-services-toowoomba.html",
+      "anchor": "Seo Services Toowoomba: A Practical Local Growth Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
